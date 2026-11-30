@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the entry text to entry.txt.
 
-Entry for make.fun's "Funniest Programmer Joke": The familiar dark-mode setup escalates through a triple list whose last item - people who say 'quick question' - is the fresh workplace punch, beating the worn SQL-join bar joke on freshness.
+Entry for make.fun's "Funniest Programmer Joke": the dark-mode setup
+escalates through a triple list whose last item - people who say
+'quick question' - is the fresh workplace punch.
 Deterministic: a fixed text, no network, no randomness, no clock.
 """
 import os
